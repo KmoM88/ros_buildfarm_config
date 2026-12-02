@@ -114,6 +114,7 @@ distributions:
     notification_emails: []
     release_builds:
       poc_fs: lyrical/release-poc-fs.yaml
+      poc_pipe: lyrical/release-poc-pipe.yaml
     source_builds:
       default: lyrical/source-build.yaml
   rolling:
