@@ -7,9 +7,9 @@ build_environment_variables:
 disable_cron_triggers: true
 docker_mode: baseline
 isolate_by_build_name: true
-jenkins_binary_job_priority: 81
+jenkins_binary_job_priority: 75
 jenkins_binary_job_timeout: 150
-jenkins_source_job_priority: 71
+jenkins_source_job_priority: 65
 jenkins_source_job_timeout: 30
 job_type: pipeline
 notifications:
