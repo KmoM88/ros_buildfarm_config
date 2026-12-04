@@ -28,9 +28,7 @@ distributions:
       overlay: humble/ci-overlay.yaml
     doc_builds:
       default: humble/doc-build.yaml
-    notification_emails:
-    - audrow+build.ros2.org@openrobotics.org
-    - ros2-buildfarm-humble@googlegroups.com
+    notification_emails: []
     release_builds:
       default: humble/release-build.yaml
       rhel: humble/release-rhel-build.yaml
@@ -57,9 +55,7 @@ distributions:
       overlay: jazzy/ci-overlay.yaml
     doc_builds:
       default: jazzy/doc-build.yaml
-    notification_emails:
-    - marcogg+build.ros2.org@intrinsic.ai
-    - ros2-buildfarm-jazzy@googlegroups.com
+    notification_emails: []
     release_builds:
       default: jazzy/release-build.yaml
       rhel: jazzy/release-rhel-build.yaml
@@ -87,8 +83,7 @@ distributions:
       overlay: kilted/ci-overlay.yaml
     doc_builds:
       default: kilted/doc-build.yaml
-    notification_emails:
-    - ros2-buildfarm-kilted@googlegroups.com
+    notification_emails: []
     release_builds:
       default: kilted/release-build.yaml
       rhel: kilted/release-rhel-build.yaml
@@ -112,12 +107,12 @@ distributions:
       nightly-fastrtps-dynamic: lyrical/ci-nightly-fastrtps-dynamic.yaml
       nightly-performance: lyrical/ci-nightly-performance.yaml
       nightly-release: lyrical/ci-nightly-release.yaml
+      nightly-release-poc-pipe: lyrical/ci-nightly-release-poc-pipe.yaml
       nightly-zenoh: lyrical/ci-nightly-zenoh.yaml
       overlay: lyrical/ci-overlay.yaml
     doc_builds:
       default: lyrical/doc-build.yaml
-    notification_emails:
-    - ros2-buildfarm-rolling@googlegroups.com
+    notification_emails: []
     release_builds:
       default: lyrical/release-build.yaml
       fedora: lyrical/release-fedora-build.yaml
@@ -142,9 +137,7 @@ distributions:
       overlay: rolling/ci-overlay.yaml
     doc_builds:
       default: rolling/doc-build.yaml
-    notification_emails:
-    - steven+build.ros2.org@openrobotics.org
-    - ros2-buildfarm-rolling@googlegroups.com
+    notification_emails: []
     release_builds:
       default: rolling/release-build.yaml
       fedora: rolling/release-fedora-build.yaml
@@ -152,9 +145,8 @@ distributions:
       unv8: rolling/release-ubuntu-arm64-build.yaml
     source_builds:
       default: rolling/source-build.yaml
-jenkins_url: https://build.ros2.org
-notification_emails:
-- steven+build.ros2.org@openrobotics.org
+jenkins_url: https://build.test.ros2.org
+notification_emails: []
 prerequisites:
   debian_repositories:
   - http://repo.ros2.org/ubuntu/building
